@@ -44,3 +44,7 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 | Y1                                                              | 8MHz            | SMD Crystal 5032 size 2 pads                                          | 1        | SMD Crystal Size 5032        |
 | Y2                                                              | 32.768KHz       | SMD Crystal 3215 size 2 pads, EPSON                                   | 1        | SMD Crystal Size 3215        |
 
+
+## Schematic (Circuit Diagram)
+
+[Download STM32 LCD Board Schematic in PDF](TFT3.5IN_480X320_STM32F103VE_100PIN.pdf)
