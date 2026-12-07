@@ -48,3 +48,9 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 ## Schematic (Circuit Diagram)
 
 [Download STM32 LCD Board Schematic in PDF](TFT3.5IN_480X320_STM32F103VE_100PIN.pdf)
+
+## TFT LCD Datasheet (PDF)
+[SPEC-Z350IT002](SPEC-Z350IT002.pdf)
+
+Buy Bare LCD from
+https://www.alibaba.com/product-detail/3-5-Inch-TFT-LCD-Screen_1601564332014.html
