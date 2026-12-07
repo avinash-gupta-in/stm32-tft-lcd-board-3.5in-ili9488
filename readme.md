@@ -8,3 +8,39 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 
 ![STM32 TFT LCD Board Block Diagram](./images/stm32_lcd_board_blockdiagram.png)
 
+## BOM (Bill of Materials)
+| Designator                                                      | Comment         | Description                                                           | Quantity | PACKAGE                      |
+| --------------------------------------------------------------- | --------------- | --------------------------------------------------------------------- | -------- | ---------------------------- |
+| BT1                                                             | BS-1220-1       | CR1220 Coin Cell Holder SMD                                           | 1        |                              |
+| C1                                                              | 470uF 25V       | SMD Aluminium Capacitor                                               | 1        | SMD ALUMINIUM CAPACITOR 8X10 |
+| C2, C4                                                          | 10uF            | SMD Tantalum Capacitor Size A, 10uF 16V SMD Tantalum Capacitor Size A | 2        | SMD TAN A                    |
+| C3, C5, C6, C7, C8, C9,<br>C10, C12, C13, C18, C19,<br>C20, C22 | 100nF           | SMD Ceramic Capacitor 0603 Package 10% 50v                            | 13       | SMD 0603                     |
+| C11, C21                                                        | 1uF             | SMD Ceramic Capacitor 0603 Package 5% 50v                             | 2        | SMD 0603                     |
+| C14, C15, C16, C17                                              | 22pF            | SMD Ceramic Capacitor 0603 Package 5% 50v                             | 4        | SMD 0603                     |
+| CON1                                                            | FRC RA 10P      | 10 Pin FRC Connector Right Angled                                     | 1        |                              |
+| CON2                                                            | MICRO_SD_CONN   |                                                                       | 1        |                              |
+| CON3, CON4                                                      | USART           |                                                                       | 2        |                              |
+| CON5                                                            | I2C             |                                                                       | 1        |                              |
+| D1, D2, D3                                                      | SS14            | SMD Schottky Barrier Rectifier 1A VF=0.5                              | 3        | DO214                        |
+| FB1                                                             | Ferrite Bead    | Ferrite Bead SMD 0603                                                 | 1        | SMD0603                      |
+| J1                                                              | DC-JACK         | DC-JACK                                                               | 1        |                              |
+| J2                                                              | BOOT            | Boot Jumpers for STM32 with 2 boot pins                               | 1        |                              |
+| LCD1                                                            | TFT LCD 480X320 | 3.5 Inch TFT LCD 480x320, ILI9486L/ILI9488 Controller Based           | 1        |                              |
+| LD1                                                             | AG_TH_LED_5R    | 5 MM Round Type Through Hole LED                                      | 1        |                              |
+| LD2, LD3, LD4                                                   | LED             | SMD LED Size 0603                                                     | 3        | SMD 0603                     |
+| R1, R5, R8, R9                                                  | 330R            | Surface Mount Chip Resistor 1% 0603 Size                              | 4        | SMD 0603                     |
+| R2, R10, R18                                                    | 4.7K            | Surface Mount Chip Resistor 1% 0603 Size                              | 3        | SMD 0603                     |
+| R3, R4                                                          | 10K             | Surface Mount Chip Resistor 1% 0603 Size                              | 2        | SMD 0603                     |
+| R6, R7, R11                                                     | 47K             | Surface Mount Chip Resistor 1% 0603 Size                              | 3        | SMD 0603                     |
+| R12, R13, R14, R15                                              | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              |          | SMD 0603                             |
+| R16, R17 (NO MOUNT)                                             | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              | 6        | SMD 0603                     |
+| SW1                                                             | SK12F14         | Slide Switch, 1P2T PCB Mount, Right Angled                            | 1        |                              |
+| SW2                                                             | TACTILE SW-6X6  | SWITCH TACTILE SPST-NO 0.05A 12V                                      | 1        |                              |
+| T1, T2                                                          | S8050           | Transistor SMD SOT23 500ma                                            | 2        | SOT-23                       |
+| U1                                                              | LM1117          | IC REG LIN 3.3V 800MA SOT223-4                                        | 1        |  SOT-223                            |
+| U2                                                              | STM32F103VET6   | 100 PIN ARM Cortex M3 Microcontroller 72MHz,64KB RAM, 512KB Flash     | 1        | LQFP100                      |
+| U3                                                              | W25Q128JV       | SPI NOR Flash Memory                                                  | 1        |                              |
+| U4                                                              | XPT2046         | 4-Wire Resistive Touch Screen Controller                              | 1        | TSSOP16                      |
+| Y1                                                              | 8MHz            | SMD Crystal 5032 size 2 pads                                          | 1        | SMD Crystal Size 5032        |
+| Y2                                                              | 32.768KHz       | SMD Crystal 3215 size 2 pads, EPSON                                   | 1        | SMD Crystal Size 3215        |
+
