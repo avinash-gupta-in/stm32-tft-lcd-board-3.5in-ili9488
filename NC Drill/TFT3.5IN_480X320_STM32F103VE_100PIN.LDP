@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\MY PROJECTS\ALTIUM\TFT3.5IN_480X320_STM32F103VE_100PIN\TFT3.5IN_480X320_STM32F103VE_100PIN.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=tft3.5in_480x320_stm32f103ve_100pin-roundholes.txt|DrillLayers=gtl,gbl
+LayersSetName=Top_Bot_Rect_Holes|DrillFile=tft3.5in_480x320_stm32f103ve_100pin-rectholes.txt|DrillLayers=gtl,gbl

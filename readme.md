@@ -32,8 +32,8 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 | R2, R10, R18                                                    | 4.7K            | Surface Mount Chip Resistor 1% 0603 Size                              | 3        | SMD 0603                     |
 | R3, R4                                                          | 10K             | Surface Mount Chip Resistor 1% 0603 Size                              | 2        | SMD 0603                     |
 | R6, R7, R11                                                     | 47K             | Surface Mount Chip Resistor 1% 0603 Size                              | 3        | SMD 0603                     |
-| R12, R13, R14, R15                                              | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              |          | SMD 0603                             |
-| R16, R17 (NO MOUNT)                                             | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              | 6        | SMD 0603                     |
+| R12, R13, R14, R15                                              | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              | 4         | SMD 0603                             |
+| R16, R17 (NO MOUNT)                                             | 2R              | Surface Mount Chip Resistor 1% 0603 Size                              | 2        | SMD 0603                     |
 | SW1                                                             | SK12F14         | Slide Switch, 1P2T PCB Mount, Right Angled                            | 1        |                              |
 | SW2                                                             | TACTILE SW-6X6  | SWITCH TACTILE SPST-NO 0.05A 12V                                      | 1        |                              |
 | T1, T2                                                          | S8050           | Transistor SMD SOT23 500ma                                            | 2        | SOT-23                       |
