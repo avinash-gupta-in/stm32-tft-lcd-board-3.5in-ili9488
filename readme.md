@@ -54,3 +54,6 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 
 Buy Bare LCD from
 https://www.alibaba.com/product-detail/3-5-Inch-TFT-LCD-Screen_1601564332014.html
+
+## Full Tutorial Series on Youtube
+[![alt text](images/Hardware-Intro.webp)](https://www.youtube.com/watch?v=LLNzwDTVduQ)
