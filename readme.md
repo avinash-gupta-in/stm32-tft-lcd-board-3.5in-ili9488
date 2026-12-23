@@ -8,6 +8,22 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 
 ![STM32 TFT LCD Board Block Diagram](./images/stm32_lcd_board_blockdiagram.png)
 
+## What's on board?
+![STM32F103 TFT LCD Board](./images/BackviewNumbered.jpg)
+
+1. **Main microcontroller STM32F103VET6** - ARM Cortex M3, 72MHz, 512KB Flash and 64KB SRAM. Flexible static memory controller peripheral.
+2. **25Q128 SPI NOR Flash** - Provide 16MB extra storage for assets like background image and icons.
+3. **SD Card Slot** - For reading and writing data from external memory cards. Can be used to view pictures from card using FATFS middleware.
+4. **Battery Backup** - For RTC(Real Time Clock) and Backup RAM memory of STM32F103. Keeps the clock running without main power supply. Use a 1220 type coin cell.
+5. **Crystal Oscillators** - Provide clock for main CPU and the RTC.
+6. **XPT2046** - Resistive touch screen controller.
+7. **1117-3.3** - 3.3v Regulator IC to power all 3.3v chips including the LCD and its backlight.
+8. **Debug Port (Serial Wire Debug SWD)** - Connect with ST-Link, download and debug code using STM32CubeIDE. 
+9. **On/Off Switch** - Controls the main power supply of the board.
+10. **DC Socket** - Main power input, please use 5V 1A DC power supply only! The plug should be center positive type.
+11. **Free GPIO** - Attach external peripheral via I2C/UART or GPIO pins. 
+
+
 ## BOM (Bill of Materials)
 | Designator                                                      | Comment         | Description                                                           | Quantity | PACKAGE                      |
 | --------------------------------------------------------------- | --------------- | --------------------------------------------------------------------- | -------- | ---------------------------- |
