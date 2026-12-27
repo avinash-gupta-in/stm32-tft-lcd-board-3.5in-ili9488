@@ -72,6 +72,34 @@ We also have some free IO header where you can connect additional peripherals to
 
 [Download STM32 LCD Board Schematic in PDF](TFT3.5IN_480X320_STM32F103VE_100PIN.pdf)
 
+## Development Support
+
+Developers can start building applications on this board with minimal effort using ST's free software ecosystem. Install STM32CubeIDE (v2.1 or later), import the sample project from the GitHub repository, and build and flash it to the target.
+STM32CubeIDE includes an integrated GNU C/C++ toolchain, on-chip debugger, and project configuration utilities. The preconfigured sample project provides:
+
+* Drivers: TFT LCD driver (ILI9488) and touchscreen controller driver.
+* Middleware: Pre-integrated LVGL graphics library and FreeRTOS.
+* Peripherals: FSMC configured for the LCD bus and SPI configured for the touchscreen controller.
+
+With board bring-up handled, developers can implement UI screens directly using LVGL widgets-either by writing C code or by exporting code from EEZ Studio or SquareLine Studio.
+
+Firmware Template
+
+[https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template](https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template)
+
+![eXtreme Logo](images/logo_extreme.png)
+
+![Squareline Studio Logo](images/logo_square_line.webp)
+
+[https://squareline.io/](https://squareline.io/)
+
+EEZ Studio (Freeware!)
+
+![EEZ Studio Logo](/images/EEZ-web-logo-new.png)
+
+[https://www.envox.eu/studio/studio-introduction](https://www.envox.eu/studio/studio-introduction)
+
+
 ## TFT LCD Datasheet (PDF)
 [SPEC-Z350IT002](SPEC-Z350IT002.pdf)
 
