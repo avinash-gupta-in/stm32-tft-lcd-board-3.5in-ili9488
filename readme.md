@@ -9,9 +9,13 @@ This board integrates a ILI9488 controller based, 3.5 inch **TFT LCD** with an *
 ![STM32 TFT LCD Board Block Diagram](./images/stm32_lcd_board_blockdiagram.png)
 
 In the above block diagram, the microcontroller is at the heart of the system. Connected to it are several peripherals and other required core circuit elements like crystal oscillators and voltage regulator.
+
 The most important peripheral is the LCD Module which is connected with the microcontroller over 16-bit parallel interface using the FSMC block (flexible static memory controller). The LCD also has a backlight made using LEDs, it is connected to the PWM block of the microcontroller so that microcontroller can adjust its brightness. The LCD also has resistive touch screen which is interfaced using XPT2046 chip over SPI.
+
 Then we have the NOR flash chip which provides additional non-volatile storage space for our system. This SPI NOR flash has 16MB storage which we can use to store additional assets like background images and icons. We also have a LED indicator which is connected to the CS line of the NOR flash IC. Whenever MCU pulls it low to access the flash, it will glow. This is useful during debugging and development phase.
+
 After it we have a micro SD card slot where you can install a standard micro SD card. This will provide yet more storage to the board.
+
 We also have some free IO header where you can connect additional peripherals to this board. This has two UARTs and one I2C port. They can also work as simple digital GPIO.
 
 
@@ -28,7 +32,11 @@ We also have some free IO header where you can connect additional peripherals to
 8. **Debug Port (Serial Wire Debug SWD)** - Connect with ST-Link, download and debug code using STM32CubeIDE. 
 9. **On/Off Switch** - Controls the main power supply of the board.
 10. **DC Socket** - Main power input, please use 5V 1A DC power supply only! The plug should be center positive type.
-11. **Free GPIO** - Attach external peripheral via I2C/UART or GPIO pins. 
+11. **Free GPIO** - Attach external peripheral via I2C/UART or GPIO pins.
+
+## Serial Wire Debug (SWD) Header
+
+![SWD Header Pinout](./images/SWD.jpg)
 
 
 ## BOM (Bill of Materials)
@@ -85,9 +93,9 @@ With board bring-up handled, developers can implement UI screens directly using 
 
 Firmware Template
 
-[https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template](https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template)
-
 ![eXtreme Logo](images/logo_extreme.png)
+
+[https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template](https://github.com/avinash-gupta-in/stm32-tft-lcd-board-3.5in-ili9488-firmware-template)
 
 ![Squareline Studio Logo](images/logo_square_line.webp)
 
